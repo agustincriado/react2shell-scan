@@ -1,0 +1,15 @@
+{
+  "name": "react2shell-scan",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Agustin Criado",
+  "license": "ISC",
+  "description": "Small script to check if your site is vulnerable",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "chalk": "^5.6.2"
+  }
+}
